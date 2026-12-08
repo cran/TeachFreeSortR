@@ -1,0 +1,38 @@
+Package: TeachFreeSortR
+Title: Teaching Tools for Free-Sorting Data Analysis
+Version: 0.1.0
+Authors@R: 
+    person("Jean-Michel", "Galharret", , "jeanmichelgalharret@gmail.com",
+           role = c("aut", "cre"))
+Description: A companion package for a French-language university course on
+    the free sorting task ('tri libre'), a method widely used in sensory
+    analysis and perceptual mapping; the full course material is available
+    at <https://galharret.github.io/TL/>. Provides a pedagogical,
+    step-by-step reimplementation of the classical free-sorting workflow:
+    computing individual and total dissimilarity matrices between stimuli
+    from sorting partitions, deriving the consensus partition by maximizing
+    the mean Adjusted Rand Index as in Courcoux, Faye and Qannari (2014)
+    <doi:10.1016/j.foodqual.2013.06.013>, performing multidimensional
+    scaling with 'smacof', assessing configuration stability with
+    Procrustes-aligned bootstrap confidence ellipses, and visualizing the
+    resulting maps with 'ggplot2'. Designed for teaching purposes, to let
+    students inspect and compare each step of the analysis rather than
+    relying on a single opaque function.
+License: MIT + file LICENSE
+URL: https://github.com/GALHARRET/TeachFreeSortR,
+        https://galharret.github.io/TL/
+BugReports: https://github.com/GALHARRET/TeachFreeSortR/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: dplyr, ggplot2, ggrepel, rlang, smacof, stats, vegan
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Language: en
+Config/roxygen2/version: 8.0.0
+NeedsCompilation: no
+Packaged: 2026-11-15 11:46:34 UTC; jean-michelgalharret
+Author: Jean-Michel Galharret [aut, cre]
+Maintainer: Jean-Michel Galharret <jeanmichelgalharret@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-08 10:20:13 UTC
